@@ -2,9 +2,13 @@
 
 App interactiva en español para aprender PowerShell desde cero. Cada lección trae su explicación, ejercicios y una consola simulada en el navegador donde practicas los comandos sin instalar nada.
 
+**[Abrir la app →](https://kevn27.github.io/dominar-powershell/)**
+
 ## Cómo usarla
 
-Abre `index.html` en el navegador. No necesita servidor ni compilación.
+Úsala en línea en <https://kevn27.github.io/dominar-powershell/>, sin instalar nada.
+
+También puedes descargar el repositorio y abrir `index.html` en el navegador. No necesita servidor ni compilación.
 
 Si prefieres servirla en local:
 
